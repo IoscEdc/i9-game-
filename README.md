@@ -33,7 +33,7 @@ frozenlake-agent/
 
 ```bash
 # 1. Navigate to the agent directory
-cd /workspaces/Production-Rag/frozenlake-agent
+cd frozenlake-agent-gameplay
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -47,7 +47,7 @@ cp .env.example .env
 ## Usage
 
 ```bash
-cd /workspaces/Production-Rag/frozenlake-agent
+cd frozenlake-agent-gameplay
 python main.py
 ```
 
