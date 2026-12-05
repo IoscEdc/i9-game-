@@ -13,8 +13,7 @@ A Reinforcement Learning agent that plays **FrozenLake-v1** using Google's **Gem
 ## Project Structure
 
 ```
-Production-Rag/
-└── frozenlake-agent/
+frozenlake-agent/
     ├── main.py                 # Entry point: runs episodes, prints summary
     ├── gemini_decision_client.py  # HTTP client for Gemini Decision API w/ retries
     ├── utils.py                # Grid rendering, state prep, action helpers
